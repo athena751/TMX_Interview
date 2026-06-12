@@ -1,0 +1,28 @@
+{
+  "name": "equation-parser",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:grammar": "nearleyc src/parser/grammar.ne -o src/parser/grammar.js",
+    "predev": "npm run build:grammar",
+    "prebuild": "npm run build:grammar",
+    "pretest": "npm run build:grammar",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "moo": "^0.5.2",
+    "nearley": "^2.20.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  }
+}
